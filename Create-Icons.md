@@ -14,7 +14,7 @@ Path to assets directory is optional; if not provided by execution context it is
 | imagick.convert.path | String | fully qualified system path for IMagick binary |
 
 ## Parameters
-All parameters are mandatory but they have default values. Color can be either a color name supported by IMagick image processor or hash RGB color with format #rrggbb.
+All parameters are mandatory but they have default values. Color can be either a color name supported by [IMagick](https://imagemagick.org/) image processor or hash RGB color with format #rrggbb.
 
 | Name             | Type    | Description |
 |------------------|---------|-------------------------------------------------------------|
