@@ -5,7 +5,7 @@ Generated icon is a circle filled with _background color_ and a text with _text 
 
 There are multiple icon sizes, but all with aspect ratio 1:1. Current implemented sizes: 128, 144, 152, 192, 256 and 512.
 
-## Execution Context
+## Properties
 Path to assets directory is optional; if not provided by execution context it is prompted from user on parameters. IMagick path is mandatory. 
  
 | Name                 | Type   | Description |
