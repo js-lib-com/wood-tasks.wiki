@@ -3,7 +3,7 @@ Clean building files on current project.
 ## Description
 Remove __all__ files from project build directory. Be aware that this command does not attempt to ensure that _build.dir_ property is configured properly.
 
-## Execution Context
+## Properties
 Path to build directory is mandatory; if not provided by execution context task is aborted. It is critical to be sure _build.dir_ property refers to the right directory.
  
 | Name      | Type   | Description                                    |
