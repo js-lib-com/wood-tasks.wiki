@@ -1,6 +1,8 @@
 [Home](Home)
 
-[Context Properties](Context-Properties)
+Running Context
+- [Project Properties](Project-Properties)
+- [Project Descriptor](Project-Descriptor)
 
 Tasks
 - [Clean Project](Clean-Project)
