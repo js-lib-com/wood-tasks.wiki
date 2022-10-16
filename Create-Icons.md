@@ -1,4 +1,3 @@
-# Create Icons - ver. 0.0.1-SNAPSHOT
 Create size variants for application icons, generating surrogate icon if the base icon is missing.
 
 ## Description
