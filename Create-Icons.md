@@ -1,4 +1,4 @@
-Create size variants for application icons, generating surrogate icon if the base icon is missing. Uses _icons_ property from PWA manifest file.
+Create size variants for application icons, generating surrogate icon if the base icon is missing. Uses _icons_ property from PWA manifest file; if manifest files is missing create only a 96 pixels icon.
 
 ## Description
 Generated icon is a circle filled with _background color_ and a text with _text color_. Text is the application alias and formed from first two characters of the application name.
