@@ -3,7 +3,7 @@ Create size variants for application icons, generating surrogate icon if the bas
 ## Description
 Generated icon is a circle filled with _background color_ and a text with _text color_. Text is the application alias and formed from first two characters of the application name.
 
-There are multiple icon sizes, but all with aspect ratio 1:1. Current implemented sizes: 128, 144, 152, 192, 256 and 512.
+There are multiple icon sizes, but all with aspect ratio 1:1. Current implemented sizes: 96, 128, 144, 152, 192, 256 and 512.
 
 ## Properties
 Path to assets directory is optional; if not provided by execution context it is prompted from user on parameters. IMagick path is mandatory. 
